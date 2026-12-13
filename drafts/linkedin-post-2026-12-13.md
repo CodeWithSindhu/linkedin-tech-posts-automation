@@ -2,19 +2,19 @@
 
 > One-topic daily draft. Verify the article, edit the opinion to match your own experience, and check image rights before publishing.
 
-**Niche:** WordPress
-**Topic:** How to Build a Dynamic Service-Based Budget Dropdown in WordPress Using PHP and JavaScript
-**Published:** 2026-12-12T15:10:25+00:00
-**Source:** DEV — WordPress
-**Article:** https://dev.to/digi_dwar_developmen/how-to-build-a-dynamic-service-based-budget-dropdown-in-wordpress-using-php-and-javascript-25ca
+**Niche:** Developer Tips & Smart Hacks
+**Topic:** Why we put our AI agents' memory in plain Markdown files on your computer
+**Published:** 2026-12-13T17:57:10+00:00
+**Source:** DEV — Productivity
+**Article:** https://dev.to/philip_incredible/why-we-put-our-ai-agents-memory-in-plain-markdown-files-on-your-computer-3o68
 
 ## Suggested post
 
-How to Build a Dynamic Service-Based Budget Dropdown in WordPress Using PHP and JavaScript
+Why we put our AI agents' memory in plain Markdown files on your computer
 
-A visitor opens a contact form from an SEO page, chooses a monthly budget, then switches to website development . Should the form keep the selected amount?
+When we started building Incredible , we assumed agent memory belonged in a hosted database. Almost every AI product we looked at stored facts in cloud embeddings and hidden database tables
 
-Topic: WordPress.
+Topic: Developer Tips & Smart Hacks.
 
 The practical angle to look for:
 • What changed from the previous approach?
@@ -22,9 +22,9 @@ The practical angle to look for:
 
 Would you try this in a real project?
 
-Source: https://dev.to/digi_dwar_developmen/how-to-build-a-dynamic-service-based-budget-dropdown-in-wordpress-using-php-and-javascript-25ca
+Source: https://dev.to/philip_incredible/why-we-put-our-ai-agents-memory-in-plain-markdown-files-on-your-computer-3o68
 
-#WordPress #WebDevelopment #PHP
+#CodingTips #DeveloperProductivity #Programming
 
 ## Custom article graphics
 
@@ -40,7 +40,7 @@ Image file: drafts/images/2026-12-13-linkedin-card-1.jpg
 
 ![Original article image](images/2026-12-13-source-1.jpg)
 
-Source image: https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fslq3glg5y97qvpgkpa7r.png
+Source image: https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk32sxknczq0s4all7i9b.png
 
 ![Original article image](images/2026-12-13-source-2.jpg)
 
