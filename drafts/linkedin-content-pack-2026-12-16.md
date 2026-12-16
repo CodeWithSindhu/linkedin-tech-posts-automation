@@ -2,9 +2,9 @@
 
 One topic only. Niche and article are randomly selected from fresh, source-based candidates.
 
-**Selected niche:** WordPress
-**Selected topic:** Why I Hate Wordpress, Too Much Maintenance, Too Many Security Risks
-**Source:** https://dev.to/amazingmarketing/why-i-hate-wordpress-too-much-maintenance-too-many-security-risks-1jb8
+**Selected niche:** Modern CSS & Styling
+**Selected topic:** Modern CSS Fixes for Scrollbars, Dark Mode and Code Contrast
+**Source:** https://dev.to/debs_obrien/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast-2g2a
 **Draft:** drafts/linkedin-post-2026-12-16.md
 **Custom graphics:** 1
 
